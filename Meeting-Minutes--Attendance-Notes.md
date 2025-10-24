@@ -18,4 +18,11 @@ Meeting October 22nd 2025:
 * Talked about how we're going to organise our layout (final UI touches)
 * Arden telling us next steps
 * 6/6 Attendance
+***
+Meeting October 24nd 2025:
+* Delegated App First Steps
+* Tried to delegate user stories
+* Made a Document for keeping track of progress
+* Complained about midterm
+* 5/6 Attendance (arro)
 
