@@ -35,3 +35,4 @@ Meeting October 29th 2025:
 * Firebase events were setup
 * Everyone made branches
 * 4/6 Attendance (safir+neaz)
+* ~140 mins
