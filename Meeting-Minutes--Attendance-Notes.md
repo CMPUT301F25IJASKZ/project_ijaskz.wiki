@@ -34,5 +34,6 @@ Meeting October 29th 2025:
 * Arden gave suggestions
 * Firebase events were setup
 * Everyone made branches
+* Added Event Class
 * 4/6 Attendance (safir+neaz)
 * ~140 mins
