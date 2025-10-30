@@ -5,12 +5,14 @@ Meeting October 13th 2025:
 * Organized Dates and Time
 * Prepared plan for next lab
 * 6/6 Attendance
+* ~120 mins
 ***
 Meeting October 15th 2025:
 * Delegated Figma Wireframe between members
 * Organized Dates and Time
 * Prepared plan for next meeting
 * 6/6 Attendance
+* ~45 mins
 ***
 Meeting October 22nd 2025:
 * Delegated Codebase responsibilities
@@ -18,6 +20,7 @@ Meeting October 22nd 2025:
 * Talked about how we're going to organise our layout (final UI touches)
 * Arden telling us next steps
 * 6/6 Attendance
+* ~120 mins
 ***
 Meeting October 24nd 2025:
 * Delegated App First Steps
@@ -25,4 +28,10 @@ Meeting October 24nd 2025:
 * Made a Document for keeping track of progress
 * Complained about midterm
 * 5/6 Attendance (arro)
-
+* ~90 mins
+***
+Meeting October 29th 2025:
+* Arden gave suggestions
+* Firebase events were setup
+* Everyone made branches
+* 4/6 Attendance (safir+neaz)
