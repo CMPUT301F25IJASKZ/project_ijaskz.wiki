@@ -37,3 +37,12 @@ Meeting October 29th 2025:
 * Added Event Class
 * 4/6 Attendance (safir+neaz)
 * ~140 mins
+***
+Meeting Nov 5th 2025:
+* Arden gave suggestions
+* Demonstration showed off
+* Implementing tests
+* Figma recommendations
+* going over part 4
+* 6/6 Attendance (safir+neaz+zeph+kiernan+arrohi+ishayat)
+* ~40 mins
