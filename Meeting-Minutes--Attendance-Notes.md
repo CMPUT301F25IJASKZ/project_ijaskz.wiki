@@ -46,3 +46,17 @@ Meeting Nov 5th 2025:
 * going over part 4
 * 6/6 Attendance (safir+neaz+zeph+kiernan+arrohi+ishayat)
 * ~40 mins
+***
+Meeting Nov 13th 2025:
+* online discussion and preperation
+* 6/6 Attendance (safir+neaz+zeph+kiernan+arrohi+ishayat)
+* ~40 mins
+***
+Meeting Nov 19th 2025:
+* Arden gave suggestions
+* Showed the Demo
+* Short team meeting for deciding what is next
+* Discussed who is doing what
+* planning for part 4
+* 5/6 Attendance (neaz+zeph+kiernan+arrohi+ishayat)
+* ~40 mins
