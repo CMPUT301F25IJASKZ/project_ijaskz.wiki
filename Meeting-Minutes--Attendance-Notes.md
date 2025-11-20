@@ -58,5 +58,5 @@ Meeting Nov 19th 2025:
 * Short team meeting for deciding what is next
 * Discussed who is doing what
 * planning for part 4
-* 5/6 Attendance (neaz+zeph+kiernan+arrohi+ishayat)
+* 6/6 Attendance (safir+neaz+zeph+kiernan+arrohi+ishayat)
 * ~40 mins
