@@ -67,4 +67,4 @@ Meeting Nov 26th 2025:
 * 6/6 Attendance (safir+neaz+zeph+kiernan+arrohi+ishayat)
 * Short team meeting for deciding what is next
 * getting ready for the presentation next week
-* ~30 mins
+* ~80 mins
