@@ -1,5 +1,0 @@
--Implement User stories 02.06.01 and 02.06.02 and upload them in the priority board.
--Finish rest of the user stories as well such as 02.06.03
--Organizer should be able to see who was selected and who was not(Another US missing)
--Implement more test cases(for both blackbox and whitebox)
--Meet by Friday to finalize the Demo and finalize everything else
