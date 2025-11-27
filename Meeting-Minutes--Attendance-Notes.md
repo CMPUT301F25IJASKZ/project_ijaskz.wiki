@@ -74,3 +74,10 @@ Meeting Nov 26th 2025:
 *Organizer should be able to see who was selected and who was not(Another US missing) 
 *Implement more test cases(for both blackbox and whitebox) 
 *Meet by Friday to finalize the Demo and finalize everything else
+
+** ROLE ALLOCATION P4**
+* Ishayat and Kiernan- Test Cases
+* Safir- UML and Editing Lottery
+* Neaz- Notification US
+* Aaro- 2 of the unfinished User Stories,javadocs and crc cards
+* Zeph- javadocs and crc cards
